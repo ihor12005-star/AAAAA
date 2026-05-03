@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Deep Scanner Pro
+Comment=Launch Deep Scanner Pro from desktop
+Exec=/usr/bin/env bash -lc '/home/ihor/Desktop/DeepScannerPro/start.sh desktop'
+Icon=utilities-terminal
+Terminal=false
+Path=/home/ihor/Desktop/DeepScannerPro
+Categories=Network;Security;
+StartupNotify=false
